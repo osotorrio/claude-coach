@@ -1,7 +1,7 @@
 <!--
 Claude Coach — Copyright (c) 2026 Oscar Sotorrio. All rights reserved.
 Dual-licensed: free for noncommercial use under the PolyForm Noncommercial License 1.0.0 (see
-LICENSE); commercial use requires a separate license (see LICENSE-COMMERCIAL.md / LICENSING.md).
+LICENSE); commercial use requires a separate license (see COMMERCIAL.md / LICENSING.md).
 Required Notice: Copyright (c) 2026 Oscar Sotorrio (https://github.com/osotorrio/claude-coach)
 -->
 
