@@ -105,4 +105,10 @@ deep-reference appendix.
 ---
 
 ## 📄 License
-MIT — see [LICENSE](./LICENSE).
+© 2026 Oscar Sotorrio. Claude Coach is **dual-licensed**:
+
+- ✅ **Free for noncommercial use** under the [PolyForm Noncommercial License 1.0.0](./LICENSE).
+- 💼 **Commercial use requires a paid license** — see [LICENSE-COMMERCIAL.md](./LICENSE-COMMERCIAL.md).
+
+See [LICENSING.md](./LICENSING.md) for what counts as commercial vs. noncommercial, and
+[CONTRIBUTING.md](./CONTRIBUTING.md) for how contributions are licensed.
