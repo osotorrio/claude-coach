@@ -10,7 +10,7 @@ protected from commercial exploitation without the author's involvement.
 | Your use | License | Cost |
 |---|---|---|
 | **Noncommercial** (see below) | [PolyForm Noncommercial License 1.0.0](./LICENSE) | Free |
-| **Commercial** (see below) | [Commercial License](./LICENSE-COMMERCIAL.md) | Paid — contact the author |
+| **Commercial** (see below) | [Commercial License](./COMMERCIAL.md) | Paid — contact the author |
 
 - ✅ **Free for noncommercial use** — under the PolyForm Noncommercial License 1.0.0.
 - 💼 **Commercial use requires a paid license** — obtained directly from Oscar Sotorrio.
@@ -39,4 +39,4 @@ in [CONTRIBUTING.md](./CONTRIBUTING.md).
 
 ## Getting a commercial license
 
-See [LICENSE-COMMERCIAL.md](./LICENSE-COMMERCIAL.md) or email **<osotorrio@gmail.com>**.
+See [COMMERCIAL.md](./COMMERCIAL.md) or email **<osotorrio@gmail.com>**.
