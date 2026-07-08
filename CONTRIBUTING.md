@@ -5,14 +5,15 @@ Thanks for your interest in improving Claude Coach! A few things to know before 
 ## Licensing of contributions
 
 Claude Coach is dual-licensed (noncommercial-free + paid commercial — see
-[LICENSING.md](./LICENSING.md)). For that model to work, the project must retain a single, clear
-copyright owner who can grant commercial licenses. Therefore:
+[LICENSING.md](./LICENSING.md)). For that model to work, a single entity (Oscar Sotorrio) must
+retain the right to license the entire work — including commercially. You keep the copyright in
+your own contributions; you grant the rights needed to relicense them. Therefore:
 
 - By submitting a contribution (a pull request, patch, or any other work), you agree to the
   **Developer Certificate of Origin** (DCO 1.1, below): you certify you wrote the contribution or
   otherwise have the right to submit it.
 - You additionally agree that you **license your contribution to Oscar Sotorrio (the project's
-  copyright holder) under terms that permit relicensing**, including offering your contribution
+  maintainer and licensor) under terms that permit relicensing**, including offering your contribution
   under both the PolyForm Noncommercial License and future commercial licenses. In other words, your
   contribution can be included in both the free and the commercial editions of Claude Coach.
 
